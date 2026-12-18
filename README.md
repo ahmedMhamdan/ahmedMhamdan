@@ -9,7 +9,7 @@
   <a href="https://ahmedmhamdan.github.io/">Portfolio Site</a> ·
   <a href="https://www.linkedin.com/in/ahmed-m-hamdan/">LinkedIn</a> ·
   <a href="https://elancer.onrender.com">Elancer Demo</a> ·
-  <a href="https://jawla-h6nk.onrender.com">Jawla</a>
+  <a href="https://jawlaplay.com/">Jawla</a>
 </p>
 
 ## About me
@@ -33,11 +33,11 @@ private messaging, deliveries, and reviews. Built with Laravel, Inertia, React, 
 automated tests, and Stripe/Moyasar payments in test mode.
 [Live demo](https://elancer.onrender.com).
 
-### [Jawla / جولة](https://jawla-h6nk.onrender.com)
+### [Jawla / جولة](https://jawlaplay.com/)
 
 A bilingual Arabic/English trivia game for two teams, built for friends and family. Each game brings six categories
 and 36 questions, with team helpers and host-controlled scoring.
-[Play Jawla](https://jawla-h6nk.onrender.com).
+[Play Jawla](https://jawlaplay.com/).
 
 ### [ResolveIQ AI Helpdesk](https://github.com/ahmedMhamdan/resolveiq-ai-helpdesk)
 
